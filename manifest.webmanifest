@@ -1,0 +1,16 @@
+{
+  "name": "Weltblick · Alemán A1",
+  "short_name": "Weltblick",
+  "description": "Módulo 1, bloque 1: identidad, origen y residencia. Alemán A1 con puente español.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6efe3",
+  "theme_color": "#2f5d6b",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
